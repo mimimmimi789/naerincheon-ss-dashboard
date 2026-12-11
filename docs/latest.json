@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 07:30 KST",
+ "updated": "2026-12-12 07:30 KST",
  "last_day": "2026-12-09",
  "forecast": {
   "issue": "2026-12-09",
@@ -185,12 +185,12 @@
   }
  },
  "sources": {
-  "WAMIS 원대교 유량": "정상 (344행)",
-  "WAMIS 원대교 수위": "정상 (344행)",
+  "WAMIS 원대교 유량": "정상 (345행)",
+  "WAMIS 원대교 수위": "정상 (345행)",
   "WAMIS 원대교 오늘 아침 수위": "정상 (7행)",
-  "기상청 AWS 일강수": "실패: ReadTimeout HTTPSConnectionPool(host='apihub.kma.go.kr', port=443): Read timed out. (read timeout=60)",
-  "기상청 인제 기온": "정상 (47행)",
-  "기상청 인제 시간강우": "정상 (1942행)",
+  "기상청 AWS 일강수": "실패: HTTPError 504 Server Error: Gateway Timeout for url: https://apihub.kma.go.kr/api/typ01/url/sfc_aws_day.php?tm2=20261208&obs=rn_day&stn=0&disp=0&help=0&authKey=",
+  "기상청 인제 기온": "정상 (48행)",
+  "기상청 인제 시간강우": "정상 (1966행)",
   "기상청 단기예보": "정상",
   "기상청 특보": "정상",
   "물모아 총량측정망 SS": "정상 (43행)",
